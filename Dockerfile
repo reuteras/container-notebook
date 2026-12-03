@@ -2,7 +2,7 @@
 # Distributed under the terms of the Modified BSD License.
 # Modified by code@ongoing.today to be smaller.
 FROM ghcr.io/astral-sh/uv:0.13.12@sha256:9a080616fc96583cc7014041433121eec66b0e00d255a25b4d9ba81397716fbb AS uv
-FROM quay.io/jupyter/base-notebook:latest@sha256:b541d0aaf3f09f690952e3022807481b0284048fb823f951af423606894981e1
+FROM quay.io/jupyter/base-notebook:latest@sha256:1db47ab375678a0112867815c03873beb2aafa8e8d714035a211506864be4898
 
 LABEL maintainer="Coding <code@ongoing.today>"
 
