@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>container-notebook</title>
+  <rect width="512" height="512" fill="#b0501a"/>
+  <rect x="168" y="64" width="176" height="184" rx="14" fill="#ffffff"/>
+  <path d="M168 104 H144 M168 156 H144 M168 208 H144" fill="none" stroke="#ffd0a6" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M220 120 H300 M220 168 H300" fill="none" stroke="#b0501a" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="72" y="276" width="368" height="156" rx="12" fill="#ffd0a6"/>
+  <rect x="116" y="308" width="20" height="92" rx="6" fill="#b0501a"/>
+  <rect x="176" y="308" width="20" height="92" rx="6" fill="#b0501a"/>
+  <rect x="236" y="308" width="20" height="92" rx="6" fill="#b0501a"/>
+  <rect x="296" y="308" width="20" height="92" rx="6" fill="#b0501a"/>
+  <rect x="356" y="308" width="20" height="92" rx="6" fill="#b0501a"/>
+</svg>
