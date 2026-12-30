@@ -54,6 +54,8 @@ jobs:
           VALIDATE_PYTHON_MYPY: false
           VALIDATE_PYTHON_PYLINT: false
           VALIDATE_YAML_PRETTIER: false
+          # shfmt off (dev-docs decisions 2026-11-21)
+          VALIDATE_SHELL_SHFMT: false
 
   # The required check (ruleset required-checks) that Dependabot auto-merge
   # waits for; see dev-docs docs/github.md.
