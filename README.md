@@ -22,3 +22,7 @@ function notebook () {
     docker run --name notebook --rm -p 8888:8888 -v C:\Users\reuteras\Documents\Jupyter\work\:/home/jovyan/work -v C:\Users\reuteras\Documents\Jupyter\.jupyter:/home/jovyan/.jupyter reuteras/container-notebook
 }
 ```
+
+## Test
+
+`tests/run.sh <image>` starts a built image, runs a notebook in it and checks the added tools. It runs on pull requests that change the image or the test.

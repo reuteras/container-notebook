@@ -1,0 +1,36 @@
+---
+# Build the image and check that Jupyter and the added tools work
+# (tests/run.sh). The image is large, so this only runs when something that
+# affects it changes.
+
+name: image-tests
+
+"on":
+  pull_request:
+    paths:
+      - "Dockerfile"
+      - "pyproject.toml"
+      - "uv.lock"
+      - "tests/**"
+      - ".github/workflows/image-tests.yml"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  image-tests:
+    name: image-tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Build image
+        run: docker build --pull -t image-tests/notebook .
+
+      - name: Run test
+        run: tests/run.sh image-tests/notebook
